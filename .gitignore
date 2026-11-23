@@ -1,0 +1,29 @@
+# Secrets & local runtime state (NEVER commit)
+mars_db.json
+server/mars_db.json
+server/tunnel_config.json
+server/cloudflared.exe
+server/cloudflared.log
+server/loader_version.json
+
+# Local machine-specific overrides
+build_env.local.bat
+src/loader/loader_config.hpp
+
+# Generated headers & compiled artifacts
+src/loader/embedded_mars_dll.hpp
+build/
+MARSLoader.exe
+MARSLoader.lnk
+*.obj
+*.res
+*.pdb
+*.exp
+*.lib
+*.dll
+*.exe
+
+# Python caches
+**/__pycache__/
+*.pyc
+*.pyo
