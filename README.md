@@ -33,3 +33,5 @@ it's made of 3 main parts:
 this is purely for educational stuff and experimenting. it's built kinda like KLAR and other game loaders, so it's **not** a plug-and-play exe out of the box - there are no prebuilt binaries or live servers included here, and you'd still need to set up a few things yourself to make it work like an actual loader (like dumping/pointing to the right game SDK & managed files to compile, setting up your own `cloudflared` tunnel + gist or real hosting, configuring your own endpoints/keys, etc., plus extra stuff if you ever wanted it fully operational).
 
 use it for learning / offline single-player messing around only.
+
+ps: 67 c++ haha
